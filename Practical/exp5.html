@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CSS Box Model and Units</title>
+<style>
+html{font-size:16px}
+body{font-family:Arial;background:#eef2f7;color:#243247;padding:20px}
+h1{text-align:center;color:#245b63}
+.card{background:white;border:3px solid #3978b9;padding:1rem;margin:1.5rem auto;max-width:80%}
+.card p{font-size:1em;line-height:1.5}
+.small{font-size:.8rem;background:#e4f2e9;padding:10px}
+.unit{width:50%;border:2px dashed #b46b20;padding:10px;margin-top:12px}
+.pixel{font-size:18px}
+.em{font-size:1.2em}
+</style>
+</head>
+<body>
+<h1>CSS Box Model</h1>
+<div class="card">
+<h2>Content, Padding, Border and Margin</h2>
+<p>The white card has inner padding, a blue border and outer margin.</p>
+<div class="unit">This box is 50% of its parent width.</div>
+<p class="small">This text uses rem-based sizing.</p>
+<p class="pixel">This text is 18px.</p>
+<p class="em">This text uses em sizing.</p>
+</div>
+<p style="text-align:center"><a href="index.html">← Back to Index</a></p>
+</body>
+</html>
